@@ -38,8 +38,8 @@ export function About({ lang }: { lang: Lang }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(dentistLd(lang))} />
       <PageHead lang={lang} pageKey="about" title={t("Dent32'yi tanıyın", "Get to know Dent32")} crumb={t("Hakkımızda", "About")}
         eyebrow={t("Beylikdüzü diş kliniği", "Dental clinic in Beylikdüzü")}
-        lead={t(`${OFFICIAL_NAME}: Beylikdüzü'nde, pazartesiden cumartesiye 09.00–22.00 arası açık bir diş polikliniği. Her tedaviyi açıkça anlatılan, yazılı bir planla yürütüyoruz.`,
-          `${OFFICIAL_NAME} (Dent32 Dental Polyclinic): a dental practice in Beylikdüzü, Istanbul, open Monday to Saturday, 9:00–22:00. Every treatment follows a clearly explained, written plan.`)} />
+        lead={t(`${OFFICIAL_NAME}: Beylikdüzü'nde, pazartesiden cumartesiye 09.00–19.00 arası açık bir diş polikliniği. Her tedaviyi açıkça anlatılan, yazılı bir planla yürütüyoruz.`,
+          `${OFFICIAL_NAME} (Dent32 Dental Polyclinic): a dental practice in Beylikdüzü, Istanbul, open Monday to Saturday, 9:00–19:00. Every treatment follows a clearly explained, written plan.`)} />
 
       <section className="section">
         <div className="wrap bio">
@@ -68,7 +68,7 @@ export function About({ lang }: { lang: Lang }) {
                 ))}
               </tbody>
             </table>
-            <p className="hours-note">{t("Klinik pazartesiden cumartesiye 09.00–22.00 arası açıktır, pazar günü kapalıdır. Randevu için WhatsApp'tan yazabilirsiniz.", "The clinic is open Monday to Saturday, 9:00–22:00, and closed on Sundays. Message us on WhatsApp to book.")}</p>
+            <p className="hours-note">{t("Klinik pazartesiden cumartesiye 09.00–19.00 arası açıktır, pazar günü kapalıdır. Randevu için WhatsApp'tan yazabilirsiniz.", "The clinic is open Monday to Saturday, 9:00–19:00, and closed on Sundays. Message us on WhatsApp to book.")}</p>
 
             <aside className="press" aria-labelledby="h-press">
               <h3 id="h-press" className="press__title">{t("Basında", "In the press")}</h3>
