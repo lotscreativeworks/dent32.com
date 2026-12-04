@@ -3,7 +3,11 @@ import { delay, PageHead } from "@/components/blocks";
 import { Icon } from "@/components/Icon";
 import { Shell } from "@/components/Shell";
 import { dentistLd, jsonLd } from "@/lib/seo";
+import contactGuide from "@/content/contact.json";
 import { ADDRESS, EMAIL, GMB, type Lang, MAP_EMBED, PHONE, PHONE_E164, translator, WA } from "@/lib/site";
+
+/** İletişim sayfasındaki "Nasıl gelinir?" bölümünün çapası (site içi linkler buna gider) */
+const contactId = (lang: Lang) => (lang === "tr" ? "nasil-gelinir" : "getting-here");
 
 export function Contact({ lang }: { lang: Lang }) {
   const t = translator(lang);
@@ -42,6 +46,15 @@ export function Contact({ lang }: { lang: Lang }) {
                 loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
             </div>
             <p><a className="text-link" href={GMB} target="_blank" rel="noopener">{t("Google Haritalar'da aç ve yol tarifi al", "Open in Google Maps and get directions")}</a></p>
+          </div>
+        </div>
+      </section>
+      {/* Mahallelerden ve çevre ilçelerden ulaşım (birleştirilen "mahalleler" yazısından taşındı) */}
+      <section className="section" style={{ paddingTop: 0 }} aria-labelledby={contactId(lang)}>
+        <div className="wrap">
+          <div className="prose treat-guide">
+            <h2 id={contactId(lang)}>{contactGuide[lang].h}</h2>
+            <div dangerouslySetInnerHTML={{ __html: contactGuide[lang].html }} />
           </div>
         </div>
       </section>

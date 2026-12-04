@@ -10,10 +10,8 @@ import { Shell } from "@/components/Shell";
 import { dentistLd, jsonLd, websiteLd } from "@/lib/seo";
 import { ADDRESS, GMB, IG, type Lang, MAP_EMBED, OFFICIAL_NAME, type PageKey, PHONE, PHONE_E164, POSTS, REELS, route, STRIP, translator, VISUAL_WARNING } from "@/lib/site";
 
-/** Anasayfadaki "Beylikdüzü diş rehberleri" listesi: [sayfa anahtarı, TR, EN] */
-const LOCAL_GUIDES: [PageKey, string, string][] = [
-  ["post-beydis", "Beylikdüzü diş hekimi", "Dentist in Beylikdüzü"],
-  ["post-beypoli", "Diş polikliniği mi, diş kliniği mi?", "Dental polyclinic or clinic?"],
+/** Anasayfadaki "Beylikdüzü diş rehberleri" listesi: [sayfa anahtarı, TR, EN, isteğe bağlı çapa] */
+const LOCAL_GUIDES: [PageKey, string, string, string?][] = [
   ["post-ruhsat", "Ruhsatlı diş polikliniği nasıl anlaşılır?", "Is the dental practice licensed?"],
   ["post-huseyinasci", "Dr. Hüseyin Aşcı kimdir?", "Who is Dr. Hüseyin Aşcı?"],
   ["post-kadro", "Beylikdüzü diş hekimlerimiz", "Our dentists in Beylikdüzü"],
@@ -22,15 +20,15 @@ const LOCAL_GUIDES: [PageKey, string, string][] = [
   ["treat-kaplama", "Zirkonyum kaplama", "Zirconia crowns"],
   ["post-lamine", "Lamine kaplama", "Laminate veneers"],
   ["treat-gulus", "Gülüş tasarımı", "Smile design"],
-  ["post-beyorto", "Ortodonti ve şeffaf plak", "Orthodontics and aligners"],
+  ["treat-orto", "Ortodonti ve şeffaf plak", "Orthodontics and aligners"],
   ["treat-beyaz", "Diş beyazlatma", "Teeth whitening"],
   ["treat-kanal", "Kanal tedavisi", "Root canal treatment"],
   ["treat-diseti", "Diş eti tedavisi", "Gum treatment"],
   ["treat-cocuk", "Çocuklarda diş tedavisi", "Dental care for children"],
-  ["post-beyprotez", "Protez diş", "Dentures"],
+  ["post-takmatemizlik", "Protez diş (takma diş)", "Dentures"],
   ["post-beynobet", "Nöbetçi, acil ve hafta sonu diş hekimi", "Emergency and weekend dentist"],
   ["post-beyfiyat", "Diş tedavisi fiyatları", "Treatment prices"],
-  ["post-beymahalle", "Mahallelerden ve çevre ilçelerden ulaşım", "Getting here from nearby areas"],
+  ["contact", "Mahallelerden ve çevre ilçelerden ulaşım", "Getting here from nearby areas", "nasil-gelinir|getting-here"],
 ];
 
 export function Home({ lang }: { lang: Lang }) {
@@ -44,6 +42,9 @@ export function Home({ lang }: { lang: Lang }) {
     { q: "Tedavi fiyatlarını önceden öğrenebilir miyim?", a: "Fiyat; diş sayısına, kullanılacak malzemeye ve ek işlem gerekip gerekmediğine göre değişir. Fotoğraf ve röntgen gönderirseniz ön bilgi verebiliriz; kesin plan ve maliyet muayeneden sonra kalem kalem yazılı olarak verilir." },
     { q: "Yurt dışından geliyorum, tedavimi nasıl planlarım?", a: `Röntgen ve fotoğraflarınızı WhatsApp'tan gönderin. Hekim ön değerlendirme yapar; kaç ziyaret gerektiğini ve İstanbul'da ne kadar kalmanız gerektiğini birlikte konuşuruz. Ayrıntılar için <a class="text-link" href="${route("post-istanbul", lang)}">planlama rehberimize</a> bakabilirsiniz.` },
     { q: "Tedavi sırasında ağrı hissedecek miyim?", a: "İşlemlerin çoğu lokal anestezi altında yapılır ve tedavi sırasında belirgin ağrı beklenmez. İşlem sonrası olabilecek hassasiyeti ve ne yapmanız gerektiğini önceden anlatırız. Diş hekimi kaygınız varsa randevu alırken bize söyleyin." },
+    { q: "Diş hekimi korkum var, nereden başlamalıyım?", a: "Randevu alırken bunu söylemeniz yeterli. İlk randevuyu yalnızca tanışma ve muayene olarak planlıyoruz; hazır hissetmiyorsanız aynı gün tedaviye başlamıyoruz. Her adımı önceden anlatıyor, elinizi kaldırdığınızda duruyor ve ilk tedavileri kısa seanslarla başlatıyoruz. Uzun süredir diş hekimine gitmediyseniz de yargılamadan öncelikleri birlikte belirliyoruz." },
+    { q: "Hangi tedaviler tek seansta biter?", a: "Muayene, diş taşı temizliği, birçok dolgu, basit diş çekimi, bonding ve klinikte beyazlatma çoğu zaman tek seansta biter. Kanal tedavisi enfeksiyon yoksa çoğunlukla tek seansta, apse varsa iki seansta tamamlanır. Zirkonyum ve lamine kaplama laboratuvar aşaması nedeniyle birkaç randevu, implant ise kemiğin iyileşmesi nedeniyle birkaç ay ister. Az randevuyla bitirmek isterseniz işlemleri muayenede birlikte gruplarız." },
+    { q: "İngilizce hizmet veriyor musunuz?", a: `Evet. Muayene, yazılı tedavi planı ve tedavi sonrası bilgiler İngilizce de verilebilir; WhatsApp'tan İngilizce yazabilirsiniz. Beylikdüzü'nde yaşayan yabancı hastalar ve yurt dışından gelenler için planlamayı <a class="text-link" href="${route("post-istanbul", lang)}">bu rehberde</a> anlattık.` },
   ] : [
     { q: "Where in Beylikdüzü is Dent32?", a: `We're at Ginza Lavinya on the E-5 service road in Barış (No:30 D:179, 34520 Beylikdüzü, Istanbul), easy to reach from Esenyurt, Avcılar and Büyükçekmece too. The map and directions are on our <a class="text-link" href="${route("contact", lang)}">contact page</a>.` },
     { q: "Which dentists work at Dent32?", a: `Three dentists see patients at our clinic in Beylikdüzü: founder Dr. Hüseyin Aşcı, Dt. Anıl Işıklı and Dt. Fulya Toraman. Dr. Aşcı's clinical work centres on dental implants, All-on-4 and All-on-6 full-arch implants, zirconia crowns and porcelain veneers. Meet them in <a class="text-link" href="${route("post-kadro", lang)}">our dentists in Beylikdüzü</a>.` },
@@ -52,6 +53,9 @@ export function Home({ lang }: { lang: Lang }) {
     { q: "Can I find out treatment prices in advance?", a: "Price depends on the number of teeth, the materials used and whether additional procedures are needed. If you send photos and X-rays we can give preliminary information; the final plan and cost are given in writing, itemised, after the examination." },
     { q: "I'm coming from abroad. How do I plan my treatment?", a: `Send your X-rays and photos via WhatsApp. The dentist will make a preliminary assessment, and together we'll discuss how many visits you need and how long to stay in Istanbul. See our <a class="text-link" href="${route("post-istanbul", lang)}">planning guide</a> for details.` },
     { q: "Will I feel pain during treatment?", a: "Most procedures are done under local anaesthetic, and no significant pain is expected during treatment. We explain any sensitivity you might have afterwards and what to do. If you feel anxious about the dentist, let us know when booking." },
+    { q: "I'm afraid of the dentist. Where do I start?", a: "Just tell us when you book. We plan the first appointment as a chance to meet and be examined; if you don't feel ready, we don't start treatment that day. We explain each step beforehand, stop as soon as you raise your hand and begin with short visits. If it's been years since you last saw a dentist, we set priorities together without judgement." },
+    { q: "Which treatments can be finished in one visit?", a: "An examination, scale and polish, most fillings, simple extractions, bonding and in-clinic whitening are usually done in a single visit. A root canal is often finished in one visit if there's no infection, or two if there's an abscess. Zirconia crowns and veneers need a few appointments because of the lab stage, and implants need a few months for the bone to heal. If you want as few appointments as possible, we group the work together at the examination." },
+    { q: "Do you treat patients in English?", a: `Yes. The examination, the written treatment plan and aftercare information can all be given in English, and you can message us on WhatsApp in English. We explain how patients living in Beylikdüzü or coming from abroad can plan their treatment in <a class="text-link" href="${route("post-istanbul", lang)}">this guide</a>.` },
   ];
 
   const faqLd = {
@@ -198,8 +202,8 @@ export function Home({ lang }: { lang: Lang }) {
           <div className="rv" style={delay(1)}>
             <h3 className="local__title">{t("Beylikdüzü diş rehberleri", "Beylikdüzü dental guides")}</h3>
             <ul className="local__links">
-              {LOCAL_GUIDES.map(([key, tr, en]) => (
-                <li key={key}><Link href={route(key, lang)}>{t(tr, en)} <Icon name="arrow" /></Link></li>
+              {LOCAL_GUIDES.map(([key, tr, en, hash]) => (
+                <li key={key}><Link href={route(key, lang, hash?.split("|")[lang === "tr" ? 0 : 1])}>{t(tr, en)} <Icon name="arrow" /></Link></li>
               ))}
             </ul>
           </div>

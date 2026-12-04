@@ -4,10 +4,10 @@ export const dynamic = "force-static";
 
 /** Kliniğin öne çıkarmak istediği tedaviler ve bunları anlatan sayfalar (PageKey) */
 const FOCUS: [string, string, PageKey[]][] = [
-  ["İmplant tedavisi", "Dental implants", ["treat-implant", "post-implanthekimi", "post-asciimplantsss"]],
-  ["Tüm çene implant: All-on-4, All-on-6", "Full-arch implants: All-on-4, All-on-6", ["post-allon4", "post-allon8", "post-takmasabit", "post-tumagiz"]],
+  ["İmplant tedavisi", "Dental implants", ["treat-implant", "post-huseyinasci", "post-uzmanlik"]],
+  ["Tüm çene implant: All-on-4, All-on-6", "Full-arch implants: All-on-4, All-on-6", ["post-allon4", "post-allon8", "post-tumagiz"]],
   ["Zirkonyum ve e.max kaplama", "Zirconia and e.max crowns", ["treat-kaplama", "post-zirkonomur", "post-emax"]],
-  ["Lamine (porselen veneer) ve gülüş tasarımı", "Porcelain veneers and smile design", ["post-lamine", "post-zirkonlamine", "treat-gulus"]],
+  ["Lamine (porselen veneer) ve gülüş tasarımı", "Porcelain veneers and smile design", ["post-lamine", "post-kaplama", "treat-gulus"]],
 ];
 
 /**
