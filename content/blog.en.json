@@ -687,7 +687,8 @@
     "q": "Can I have an MRI with a magnet-retained denture?",
     "a": "The denture must be taken out before the scan. For the metal part attached to the implant, the radiology team and your dentist should decide together; sometimes it is temporarily removed."
    }
-  ]
+  ],
+  "reviewed": "2026-12-27"
  },
  {
   "key": "inley",
@@ -2372,7 +2373,8 @@
     "a": "Yes, it's common, especially in the first three months, and usually passes on its own. Gum bleeding can also increase in pregnancy, so take extra care with oral hygiene."
    }
   ],
-  "updated": "2026-11-15"
+  "updated": "2026-11-15",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "disipi",
@@ -3433,7 +3435,8 @@
     "a": "The dentist decides case by case, but seeing bone volume, the sinus and the nerve canal in 3D makes planning safer. It is usually needed for multiple implants, suspected bone loss or full-arch plans."
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-04",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "cekimkanal",
@@ -4228,7 +4231,8 @@
     "a": "For many children it is. If there's a clear delay compared with peers, or a tooth on one side has changed but its partner hasn't, an X-ray check is advised."
    }
   ],
-  "updated": "2026-11-15"
+  "updated": "2026-11-15",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "kanin",
@@ -5344,7 +5348,8 @@
   "doctorNote": {
    "in": "what-if-a-filling-or-crown-feels-high",
    "text": "It is hard to feel your bite properly while numb, so if a day or two later something feels high, do drop by the clinic. A bite adjustment usually takes a few minutes and helps keep the tooth from being overloaded unnecessarily."
-  }
+  },
+  "reviewed": "2026-12-27"
  },
  {
   "key": "kaplamaagri",
@@ -8568,7 +8573,8 @@
     "a": "Yes, different options can be combined in the same smile according to each tooth's needs."
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-04",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "kopru",

@@ -683,7 +683,8 @@
     "q": "Mıknatıslı protezle MR çektirilir mi?",
     "a": "Protez çekimden önce çıkarılmalıdır. İmplanta bağlı metal parça için radyoloji ekibi ve diş hekiminin birlikte karar vermesi gerekir; bazen geçici olarak sökülmesi istenir."
    }
-  ]
+  ],
+  "reviewed": "2026-12-27"
  },
  {
   "key": "inley",
@@ -2372,7 +2373,8 @@
     "a": "Evet, özellikle ilk üç ayda sık görülür ve genellikle kendiliğinden geçer. Diş eti kanaması da hamilelikte artabileceğinden ağız bakımına dikkat edin."
    }
   ],
-  "updated": "2026-11-15"
+  "updated": "2026-11-15",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "disipi",
@@ -3433,7 +3435,8 @@
     "a": "Her vakada kararı hekim verir; ancak kemik hacmini, sinüsü ve sinir kanalını üç boyutlu görmek planlamayı güvenli hale getirir. Birden fazla implant, kemik eksikliği şüphesi ya da tüm çene implant planlarında genellikle gereklidir."
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-04",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "cekimkanal",
@@ -4228,7 +4231,8 @@
     "a": "Birçok çocukta normaldir. Yaşıtlarına göre belirgin bir gecikme varsa ya da bir taraftaki diş değiştiği hâlde eşi değişmiyorsa röntgenle kontrol önerilir."
    }
   ],
-  "updated": "2026-11-15"
+  "updated": "2026-11-15",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "kanin",
@@ -5344,7 +5348,8 @@
   "doctorNote": {
    "in": "dolgu-ya-da-kaplama-yuksek-geldiyse-ne-yapilir",
    "text": "Uyuşukken ısırmayı tam hissetmek zordur; bu yüzden bir iki gün sonra \"bir şey yüksek gibi\" hissederseniz çekinmeden kliniğe uğrayın. Kapanış ayarı çoğu zaman birkaç dakika sürer ve dişin gereksiz yere zorlanmasını önlemeye yardımcı olur."
-  }
+  },
+  "reviewed": "2026-12-27"
  },
  {
   "key": "kaplamaagri",
@@ -8573,7 +8578,8 @@
     "a": "Evet, farklı dişlerin ihtiyacına göre aynı gülüşte farklı seçenekler birlikte kullanılabilir."
    }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-04",
+  "reviewed": "2026-12-27"
  },
  {
   "key": "kopru",
